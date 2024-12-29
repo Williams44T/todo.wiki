@@ -1,5 +1,3 @@
-# Initial Design
-
 ## Overview
 A todo server will be hosted on an AWS EC2 instance. DynamoDB will be used as a database. A command line interface will be in the initial user interface. All will work together to provide the features listed below.
 
