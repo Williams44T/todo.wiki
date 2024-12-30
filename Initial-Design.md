@@ -46,7 +46,7 @@ Examples of what these commands might look like:
 - `todo get --recurring --tag gym,cats --tag-exclude daily` returns all recurring tasks tagged as gym or cats and not tagged as daily
 - `todo get --tag cleaning&daily` returns all uncompleted tasks tagged as cleaning and daily
 
-#### Settings & Default
+#### Settings & Defaults
 Users will be able to adjust settings that influence how todo suggestions are made and how read request responses are formed. Users will be able to set default values for certain task/event properties.
 
 ## Detailed Overview
