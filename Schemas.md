@@ -1,6 +1,3 @@
-## Schemas
-Defining schemas here as proto messages.
-
 ### Task
 ```
 message Type {
