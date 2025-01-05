@@ -24,11 +24,8 @@ This list was retrospectively created just for documentation purposes:
 - [ ] Deploy and manually test GetTodo endpoint with CLI
 
 ## Database
-- [ ] Create DynamoDB staging database
-- [ ] Create DynamoDB interface and a mock interface
-- [ ] Inject a couple sample tasks into staging database
-- [ ] Update API GetTodo endpoint to call DDB interface
-- [ ] Update integration test for this new GetTodo implementation
+- [x] Use Github workflow that creates local DynamoDB image to test against
+- [x] Create DynamoDB interface with stubs of all expected methods
 
 ## User Flows
 Implement code, unit tests, and integration tests for each of the following user flows:
